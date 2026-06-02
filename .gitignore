@@ -1,0 +1,16 @@
+.vs/
+packages/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Build output inside the WPF project
+ProcDumpGui/bin/
+ProcDumpGui/obj/
+
+# ProcDump is a Microsoft Sysinternals tool. Download it separately.
+ProcDumpGui/Procdump/*.exe
